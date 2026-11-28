@@ -1,6 +1,5 @@
 
 #!/bin/bash
-
 # ==========================================
 # CIS 4431 - IT Automation
 # Lab 11 - Linux Disk Space Monitoring
@@ -8,7 +7,7 @@
 
 # Student Information
 # Change the name below to your full name.
-STUDENT_NAME="Your Name Here"
+STUDENT_NAME="Alex Aguilar del-Orbe"
 
 # Display student information
 echo "=================================="
@@ -26,3 +25,4 @@ df -h /
 
 echo ""
 echo "Report Completed!"
+echo "i dont know what to do"
