@@ -25,4 +25,3 @@ df -h /
 
 echo ""
 echo "Report Completed!"
-echo "i dont know what to do"
