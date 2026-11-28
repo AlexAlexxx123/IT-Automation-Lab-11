@@ -6,7 +6,7 @@
 
 # Student Information
 # Change the name below to your full name.
-$StudentName = "Mahdee3"
+$StudentName = "Alex Aguilar del-Orbe"
 
 # Display student information
 Write-Host "=================================="
